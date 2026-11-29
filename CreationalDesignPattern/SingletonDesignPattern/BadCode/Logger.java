@@ -8,7 +8,7 @@ public class Logger {
     public static Logger getInstance() {
  // If multiple threads come together then they will get different instances which is to be avoided
  // So, we have used synchronized keyword which will process threads one by one       
- // public static synchronized Logger getInstance() { is also a bad code 
+ // 'public static synchronized Logger getInstance()' { is also a bad code 
  // as it Synchronizes the complete process. 
  // In that case if multiple threads are there then they will have to wait for whole process
  // Whereas it should wait for just "if condition" only 
