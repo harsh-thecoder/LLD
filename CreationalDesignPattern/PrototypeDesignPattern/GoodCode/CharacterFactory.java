@@ -9,25 +9,22 @@ public class CharacterFactory {
 
     public Character createCharacterWithNewName(String name) throws CloneNotSupportedException{
         Character clonedCharacter = prototypeCharacter.clone();
-        // Only in the case of shallow cloning not required for deep cloning 
+        // Only in the case where shallow cloning is being done by prototypeCharacter.clone() not required for deep cloning 
         clonedCharacter = new Character(name,clonedCharacter.health,clonedCharacter.attackPower, clonedCharacter.level);
-        // clonedCharacter.setName(name);
         return clonedCharacter;
     }
 
     public Character createCharacterWithNewLevel(int level) throws CloneNotSupportedException{
         Character clonedCharacter = prototypeCharacter.clone();
-        // Only in the case of shallow cloning not required for deep cloning 
+        // Only in the case where shallow cloning is being done by prototypeCharacter.clone() not required for deep cloning 
         clonedCharacter = new Character(clonedCharacter.name,clonedCharacter.health,clonedCharacter.attackPower,level);
-        // clonedCharacter.setName(name);
         return clonedCharacter;
     }
 
     public Character createCharacterWithMoreAttackPower(int attackPower) throws CloneNotSupportedException{
         Character clonedCharacter = prototypeCharacter.clone();
-        // Only in the case of shallow cloning not required for deep cloning 
+        // Only in the case where shallow cloning is being done by prototypeCharacter.clone() not required for deep cloning 
         clonedCharacter = new Character(clonedCharacter.name,clonedCharacter.health,attackPower, clonedCharacter.level);
-        // clonedCharacter.setName(name);
         return clonedCharacter;
     }
 }
