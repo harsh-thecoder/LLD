@@ -1,6 +1,5 @@
 package SnakeAndFoodGame;
 
-import java.util.Optional;
 import java.util.Scanner;
 
 /*
@@ -10,6 +9,7 @@ import java.util.Scanner;
    4. FactoryDesignPattern -> FoodItem, Bonus, Normal, FoodFactory
    5. SingletonDesignPattern -> GameBoard
    6. Then go on Implementing SnakeGame using all these logics
+   7. Then finally Use snakeGame in the main function to demonstrate the Project
 */
 public class SnakeGameMain {
     public static void main(String[] args) {
